@@ -32,6 +32,9 @@ private:
   int _X; // Współrzędna X (jeśli dotyczy)
   int _Y; // Współrzędna Y (jeśli dotyczy)    
   int _Z; // Współrzędna Z (jeśli dotyczy)
+  int _OX; // Współrzędna OX (jeśli dotyczy)
+  int _OY; // Współrzędna OY (jeśli dotyczy)
+  int _OZ; // Współrzędna OZ (jeśli dot
  public:
   /*!
    * \brief

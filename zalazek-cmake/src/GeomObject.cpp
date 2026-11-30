@@ -21,3 +21,17 @@ Vector3D& GeomObject::SetPos_m(int X, int Y, int Z) {
     _Pos_m = Vector3D(X, Y, Z);
     return _Pos_m;
 }
+
+const Vector3D& GeomObject::GetOrient_m() const {
+    return _Orient_m;
+}
+
+Vector3D& GeomObject::ModOrient_m(int OX, int OY, int OZ) {
+    Vector3D orient = Vector3D(OX, OY, OZ);
+    return _Orient_m += orient;
+}
+
+Vector3D& GeomObject::SetOrient_m(int OX, int OY, int OZ) {
+    _Orient_m = Vector3D(OX, OY, OZ);
+    return _Orient_m;
+}

@@ -9,6 +9,7 @@ typedef g3d::Vector Vector3D;
 class GeomObject {
 private:
     Vector3D _Pos_m;
+    Vector3D _Orient_m;
     std::string _Name;
 
 public:
@@ -19,9 +20,12 @@ public:
     void SetName(const std::string& Name);
     
     const Vector3D& GetPos_m() const;
+    const Vector3D& GetOrient_m() const;
     Vector3D& ModPos_m(int X, int Y, int Z);
+    Vector3D& ModOrient_m(int OX, int OY, int OZ);
 
     Vector3D& SetPos_m(int X, int Y, int Z);
+    Vector3D& SetOrient_m(int OX, int OY, int OZ);
 };
 
 #endif
