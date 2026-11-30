@@ -48,7 +48,11 @@ bool Interp4Move::ReadParams(std::istream& Strm_CmdsList) {
 }
 
 void Interp4Move::PrintCmd() const {
+<<<<<<< HEAD
     std::cout << "Move -- przesuń " << _ObjectName << " z prędkością " << _Speed << "m/s o " << _Distance << "m" << std::endl;
+=======
+    std::cout << "Move -- przesuń " << _ObjectName << " na pozycję " << _X << ", " << _Y << ", " << _Z << std::endl;
+>>>>>>> addbf8e452b5cc9717f7c1b913908f0e806375a4
 }
 
 

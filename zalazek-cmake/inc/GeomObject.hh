@@ -8,6 +8,7 @@ typedef g3d::Vector Vector3D;
 
 class GeomObject {
 private:
+    int _Rotation;
     Vector3D _Pos_m;
     Vector3D _Orient_m;
     std::string _Name;
@@ -25,7 +26,12 @@ public:
     Vector3D& ModOrient_m(int OX, int OY, int OZ);
 
     Vector3D& SetPos_m(int X, int Y, int Z);
+<<<<<<< HEAD
     Vector3D& SetOrient_m(int OX, int OY, int OZ);
+=======
+    const int GetRotation() const;
+    int ModRotation(int deg);
+>>>>>>> addbf8e452b5cc9717f7c1b913908f0e806375a4
 };
 
 #endif

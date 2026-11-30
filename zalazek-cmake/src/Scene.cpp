@@ -24,4 +24,8 @@ std::shared_ptr<GeomObject> Scene::FindGeomObj(const std::string& ObjName) {
         return nullptr; 
     }
     return it->second;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> addbf8e452b5cc9717f7c1b913908f0e806375a4

@@ -22,6 +22,7 @@ Vector3D& GeomObject::SetPos_m(int X, int Y, int Z) {
     return _Pos_m;
 }
 
+<<<<<<< HEAD
 const Vector3D& GeomObject::GetOrient_m() const {
     return _Orient_m;
 }
@@ -35,3 +36,11 @@ Vector3D& GeomObject::SetOrient_m(int OX, int OY, int OZ) {
     _Orient_m = Vector3D(OX, OY, OZ);
     return _Orient_m;
 }
+=======
+const int GeomObject::GetRotation() const {
+    return _Rotation;
+}
+int GeomObject::ModRotation(int deg) {
+    return _Rotation += deg;
+}
+>>>>>>> addbf8e452b5cc9717f7c1b913908f0e806375a4
