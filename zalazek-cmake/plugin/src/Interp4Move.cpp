@@ -44,29 +44,33 @@ bool Interp4Move::ExecCmd(Scene& Scn, ComChannel& Channel) {
         return false;
     }
 
-    // Czas całkowity ruchu i podział na kroki (np. 10 kroków na sekundę)
-    double totalTime_s = _Distance / std::abs(_Speed);
-    int steps = std::max(1, static_cast<int>(totalTime_s * 10));
-    int stepTime_ms = static_cast<int>((totalTime_s * 1000.0) / steps);
+    // Czas całkowity ruchu i podział na kroki 
+    float totalTime_s = std::abs(_Distance / _Speed);
+    // Liczba kroków i czas trwania każdego kroku
+    int steps = std::max(1, static_cast<int>(totalTime_s * 1));
+    int stepTime_ms = static_cast<int>((totalTime_s * 500.0) / steps);
 
     // Kierunek ruchu: +1 do przodu, -1 do tyłu
-    double dir = (_Speed > 0) ? 1.0 : -1.0;
-    double stepDist = (_Distance / steps) * dir;
+    float direction = (_Speed > 0) ? 1.0f : -1.0f;
+    float stepDist = (_Distance / steps) * direction;
 
     for (int i = 0; i < steps; ++i) {
-        // Jeśli masz mutex w GeomObject, tu wywołaj obj->LockAccess();
+        std::ostringstream oss; 
+        {
+        std::lock_guard<std::mutex> objLock(obj->GetGuard()); // Zabezpieczenie dostępu do obiektu w każdym kroku
+
         _OZ = obj->Get_OZ();
-        double rad = _OZ * M_PI / 180.0;
+        float rad = _OZ * M_PI / 180.0f;
         _X = stepDist * std::cos(rad);
         _Y = stepDist * std::sin(rad);
         _Z = 0;
         obj->ModPos_m(_X, _Y, _Z);
-
-        std::ostringstream oss;
-        oss << "Obiekt " << _ObjectName << " przesunięty na pozycję: " << obj->GetPos_m();
-        // Jeśli masz mutex w GeomObject, tu wywołaj obj->UnlockAccess();
-
+        oss << "Obiekt " << _ObjectName << " przesunięty na pozycję: " << obj->GetPos_m() << " krok " << (i + 1) << "/" << steps;
+        }
+        // Wypisanie stani obiektu w terminalu
         Channel.Send(oss.str());
+
+        // Zatrzymanie wątku na czas kroku, aby symulować ruch w czasie
         std::this_thread::sleep_for(std::chrono::milliseconds(stepTime_ms));
     }
 

@@ -160,18 +160,22 @@ plugin/CMakeFiles/Interp4Rotate.dir/src/Interp4Rotate.cpp.o: \
  /usr/include/c++/15/bits/locale_facets.tcc \
  /usr/include/c++/15/bits/basic_ios.tcc \
  /usr/include/c++/15/bits/ostream.tcc /usr/include/c++/15/istream \
- /usr/include/c++/15/bits/istream.tcc \
- /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/src/../inc/Interp4Rotate.h \
- /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/AbstractInterp4Command.hh \
- /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/ComChannel.hh \
- /usr/include/c++/15/mutex /usr/include/c++/15/bits/chrono.h \
- /usr/include/c++/15/ratio /usr/include/c++/15/cstdint \
+ /usr/include/c++/15/bits/istream.tcc /usr/include/c++/15/thread \
+ /usr/include/c++/15/bits/std_thread.h \
+ /usr/include/c++/15/bits/unique_ptr.h \
+ /usr/include/c++/15/bits/this_thread_sleep.h \
+ /usr/include/c++/15/bits/chrono.h /usr/include/c++/15/ratio \
+ /usr/include/c++/15/cstdint \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /usr/include/c++/15/limits /usr/include/c++/15/ctime \
- /usr/include/c++/15/bits/parse_numbers.h \
- /usr/include/c++/15/bits/std_mutex.h \
+ /usr/include/c++/15/bits/parse_numbers.h /usr/include/c++/15/chrono \
+ /usr/include/c++/15/sstream /usr/include/c++/15/bits/sstream.tcc \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/src/../inc/Interp4Rotate.h \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/AbstractInterp4Command.hh \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/ComChannel.hh \
+ /usr/include/c++/15/mutex /usr/include/c++/15/bits/std_mutex.h \
  /usr/include/c++/15/bits/unique_lock.h \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/Scene.hh \
  /usr/include/c++/15/map /usr/include/c++/15/bits/stl_tree.h \
@@ -183,8 +187,7 @@ plugin/CMakeFiles/Interp4Rotate.dir/src/Interp4Rotate.cpp.o: \
  /usr/include/c++/15/bits/stl_tempbuf.h \
  /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
- /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/unique_ptr.h \
- /usr/include/c++/15/bits/shared_ptr.h \
+ /usr/include/c++/15/bits/align.h /usr/include/c++/15/bits/shared_ptr.h \
  /usr/include/c++/15/bits/shared_ptr_base.h \
  /usr/include/c++/15/bits/allocated_ptr.h \
  /usr/include/c++/15/ext/concurrence.h \
@@ -227,6 +230,5 @@ plugin/CMakeFiles/Interp4Rotate.dir/src/Interp4Rotate.cpp.o: \
  /usr/include/libintl.h /usr/include/c++/15/bits/codecvt.h \
  /usr/include/c++/15/bits/locale_facets_nonio.tcc \
  /usr/include/c++/15/bits/locale_conv.h \
- /usr/include/c++/15/bits/quoted_string.h /usr/include/c++/15/sstream \
- /usr/include/c++/15/bits/sstream.tcc /usr/include/c++/15/cassert \
+ /usr/include/c++/15/bits/quoted_string.h /usr/include/c++/15/cassert \
  /usr/include/assert.h

@@ -6,13 +6,16 @@
 #include <string>
 #include "Scene.hh"
 
+// Ładowanie wtyczek przez kostruktor klasy ProgramInterpreter,
 ProgramInterpreter::ProgramInterpreter() {
     if (_LibManager.AddAllPlugins() != 0) {
         std::cerr << "Blad: Nie udalo sie zaladowac wszystkich wtyczek!" << std::endl;
     }
 }
 
+// Główna funkcja wykonująca program
 bool ProgramInterpreter::ExecProgram(const char* FileName_Prog) {
+    
     std::ifstream file(FileName_Prog);
     if (!file.is_open()) {
         _CtrlChannel.LockAccess();
