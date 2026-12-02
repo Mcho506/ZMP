@@ -1,0 +1,5 @@
+Set pierwszy 1 2 3 0 0 0
+Move pierwszy 1 1
+Rotate pierwszy OX 5 50
+Set drugi 3 2 1 0 0 0 
+Move drugi 2 2

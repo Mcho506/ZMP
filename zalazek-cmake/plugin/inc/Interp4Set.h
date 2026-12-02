@@ -14,15 +14,18 @@ class Interp4Set : public AbstractInterp4Command
 {
 private:
     std::string _ObjectName; // Nazwa obiektu, na którym operuje polecenie
-    int _X;
-    int _Y;
-    int _Z;
+    float _X;
+    float _Y;
+    float _Z;
+    float _OX;
+    float _OY;
+    float _OZ;
 public:
     Interp4Set();
     virtual void PrintSyntax() const override;
     virtual void PrintCmd() const override;
     virtual bool ReadParams(std::istream& Strm_CmdsList) override;
-    virtual bool ExecCmd(Scene& Scn) override; 
+    virtual bool ExecCmd(Scene& Scn, ComChannel& Channel) override; 
 };
 
 #endif //ZALAZEK_CMAKE_INTERP4SET_H

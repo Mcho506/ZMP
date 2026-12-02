@@ -4,22 +4,20 @@
 #include <stdio.h>
 #include "Set4LibInterface.h"
 #include "Scene.hh"
+#include "ComChannel.hh"
 
 class ProgramInterpreter
 {
 private:
-    // Wskaznik na obiekt klasy Set4LibInterface
     Set4LibInterface _LibManager;
     Scene _Scn;
-
+    ComChannel _CtrlChannel;
 
 public:
     ProgramInterpreter();
     ~ProgramInterpreter() = default;
 
     bool ExecProgram(const char* FileName);
-    
 };
 
-
-#endif //PROGRAM_INTERPRETER_H
+#endif // PROGRAM_INTERPRETER_H

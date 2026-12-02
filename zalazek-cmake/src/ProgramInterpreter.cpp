@@ -2,59 +2,65 @@
 
 #include <iostream>
 #include <fstream>
+#include <memory>
 #include <string>
 #include "Scene.hh"
 
-
 ProgramInterpreter::ProgramInterpreter() {
-// Dpdamoe wszystkich wtyczek
-    if (_LibManager.AddAllPlugins() != 0) { 
+    if (_LibManager.AddAllPlugins() != 0) {
         std::cerr << "Blad: Nie udalo sie zaladowac wszystkich wtyczek!" << std::endl;
     }
 }
+
 bool ProgramInterpreter::ExecProgram(const char* FileName_Prog) {
     std::ifstream file(FileName_Prog);
     if (!file.is_open()) {
+        _CtrlChannel.LockAccess();
         std::cerr << "Blad: Nie mozna otworzyc pliku z programem: " << FileName_Prog << std::endl;
+        _CtrlChannel.UnlockAccess();
         return false;
     }
 
     std::string CmdName;
 
-    // Wczytanie linii z pliku w pętli
     while (file >> CmdName) {
-        
-        // Szuka pluginu obsługującego polecenie
         std::shared_ptr<LibInterface> pPlugin = _LibManager.FindPlugin(CmdName);
         if (!pPlugin) {
+            _CtrlChannel.LockAccess();
             std::cerr << "Blad: Nie znaleziono wtyczki dla polecenia '" << CmdName << "'." << std::endl;
+            _CtrlChannel.UnlockAccess();
             return false;
         }
 
-        // korzystającą z wewnętrznego wskaźnika na funkcję pCreateInterp
-        AbstractInterp4Command* pCmd = pPlugin->CreateInterpreter(); 
-        if (!pCmd) { 
+        // unique_ptr automatycznie zwolni pamięć przy wyjściu z pętli lub przy return false
+        std::unique_ptr<AbstractInterp4Command> pCmd(pPlugin->CreateInterpreter());
+        if (!pCmd) {
+            _CtrlChannel.LockAccess();
             std::cerr << "Blad: Nie udalo sie utworzyc instancji polecenia '" << CmdName << "'." << std::endl;
+            _CtrlChannel.UnlockAccess();
             return false;
         }
 
-        // Wczytaj parametry z pliku
         if (!pCmd->ReadParams(file)) {
+            _CtrlChannel.LockAccess();
             std::cerr << "Blad: Wczytywanie parametrow dla polecenia '" << CmdName << "' nie powiodlo sie." << std::endl;
-            delete pCmd; // Zabezpieczenie przed wyciekiem pamięci
+            _CtrlChannel.UnlockAccess();
             return false;
         }
-        // Wyświetl wczytane polecenie wraz z parametrami
-        pCmd->PrintCmd(); 
 
-        if (!pCmd->ExecCmd(_Scn)) {
+        // Synchronizacja wypisywania polecenia, aby wątki nie mieszały tekstu na std::cout
+        _CtrlChannel.LockAccess();
+        pCmd->PrintCmd();
+        _CtrlChannel.UnlockAccess();
+
+        // Wykonanie polecenia (wewnątrz ExecCmd blokujesz obiekt sceny i używasz _CtrlChannel do wypisywania)
+        if (!pCmd->ExecCmd(_Scn, _CtrlChannel)) {
+            _CtrlChannel.LockAccess();
             std::cerr << "Blad: Wykonanie polecenia '" << CmdName << "' nie powiodlo sie." << std::endl;
-            delete pCmd;
+            _CtrlChannel.UnlockAccess();
             return false;
         }
-
-        delete pCmd; 
     }
 
-    return true; 
+    return true;
 }

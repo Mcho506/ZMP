@@ -8,6 +8,7 @@ cmds_interpreter: \
   CMakeFiles/cmds_interpreter.dir/src/Scene.cpp.o \
   CMakeFiles/cmds_interpreter.dir/src/ProgramInterpreter.cpp.o \
   CMakeFiles/cmds_interpreter.dir/src/GeomObject.cpp.o \
+  CMakeFiles/cmds_interpreter.dir/src/ComChannel.cpp.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/libm.so \
@@ -54,6 +55,8 @@ CMakeFiles/cmds_interpreter.dir/src/Scene.cpp.o:
 CMakeFiles/cmds_interpreter.dir/src/ProgramInterpreter.cpp.o:
 
 CMakeFiles/cmds_interpreter.dir/src/GeomObject.cpp.o:
+
+CMakeFiles/cmds_interpreter.dir/src/ComChannel.cpp.o:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 

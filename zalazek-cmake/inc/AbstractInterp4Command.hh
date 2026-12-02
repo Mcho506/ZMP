@@ -6,7 +6,7 @@
 // UWAGA: Nie includujemy tutaj "Scene.hh"! 
 // Wystarczy sama zapowiedź, że taka klasa istnieje.
 class Scene; 
-
+class ComChannel;
 /*!
  * \brief Definiuje interfejs interpretera polecenia.
  */
@@ -15,12 +15,18 @@ class AbstractInterp4Command {
 
 private:
     std::string _ObjectName; // Nazwa obiektu, na którym operuje polecenie
-    int _Speed;      // Szybkość ruchu obiektu (jeśli dotyczy)
-    int _Angle;      // Kąt obrotu (jeśli dotyczy)
-    int _RotationSpeed; // Szybkość obrotu (jeśli dotyczy)
-    int _X; // Współrzędna X (jeśli dotyczy)
-    int _Y; // Współrzędna Y (jeśli dotyczy)
-    int _Z; // Współrzędna Z (jeśli dotyczy)
+    float _Distance;   // Długość drogi (jeśli dotyczy)
+    float _Speed;      // Szybkość ruchu obiektu (jeśli dotyczy)
+    std::string _Axis; // Oś obrotu (jeśli dotyczy)
+    float _Angle;      // Kąt obrotu (jeśli dotyczy)
+    float _RotationSpeed; // Szybkość obrotu (jeśli dotyczy)
+    float _X; // Współrzędna X (jeśli dotyczy)
+    float _Y; // Współrzędna Y (jeśli dotyczy)
+    float _Z; // Współrzędna Z (jeśli dotyczy)
+    float _OX; // Współrzędna OX (jeśli dotyczy)
+    float _OY; // Współrzędna OY (jeśli dotyczy)
+    float _OZ; // Współrzędna OZ (jeśli dotyczy)
+    int _PauseDuration; // Czas pauzy (jeśli dotyczy)
     public:
     virtual ~AbstractInterp4Command() {}
 
@@ -42,7 +48,7 @@ private:
     /*!
      * \brief Wykonuje polecenie na przekazanej scenie
      */
-    virtual bool ExecCmd(Scene& Scn) = 0;
+    virtual bool ExecCmd(Scene& Scn, ComChannel& Channel) = 0;
 };
 
 #endif

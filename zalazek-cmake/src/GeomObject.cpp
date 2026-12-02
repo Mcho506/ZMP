@@ -13,34 +13,28 @@ const Vector3D& GeomObject::GetPos_m() const {
     return _Pos_m;
 }
 
-Vector3D& GeomObject::ModPos_m(int X, int Y, int Z) {
+void GeomObject::ModPos_m(float X, float Y, float Z) {
     Vector3D move = Vector3D(X, Y, Z);
-    return _Pos_m += move;
+    _Pos_m += move;
 }
-Vector3D& GeomObject::SetPos_m(int X, int Y, int Z) {
+void GeomObject::SetPos_m(float X, float Y, float Z) {
     _Pos_m = Vector3D(X, Y, Z);
-    return _Pos_m;
 }
 
-<<<<<<< HEAD
 const Vector3D& GeomObject::GetOrient_m() const {
     return _Orient_m;
 }
 
-Vector3D& GeomObject::ModOrient_m(int OX, int OY, int OZ) {
-    Vector3D orient = Vector3D(OX, OY, OZ);
-    return _Orient_m += orient;
+void GeomObject::Mod_OX(float OX) {
+    _Orient_m[0] += OX;
+}
+void GeomObject::Mod_OY(float OY) {
+    _Orient_m[1] += OY;
+}
+void GeomObject::Mod_OZ(float OZ) {
+    _Orient_m[2] += OZ;
 }
 
-Vector3D& GeomObject::SetOrient_m(int OX, int OY, int OZ) {
+void GeomObject::SetOrient_m(float OX, float OY, float OZ) {
     _Orient_m = Vector3D(OX, OY, OZ);
-    return _Orient_m;
 }
-=======
-const int GeomObject::GetRotation() const {
-    return _Rotation;
-}
-int GeomObject::ModRotation(int deg) {
-    return _Rotation += deg;
-}
->>>>>>> addbf8e452b5cc9717f7c1b913908f0e806375a4

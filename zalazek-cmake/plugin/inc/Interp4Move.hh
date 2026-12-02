@@ -27,14 +27,14 @@
 class Interp4Move: public AbstractInterp4Command {
 private:
   std::string _ObjectName; // Nazwa obiektu, na którym operuje polecenie
-  int _Speed;      // Szybkość ruchu obiektu (jeśli dotyczy)
-  int _Distance;   // Długość drogi (jeśli dotyczy)
-  int _X; // Współrzędna X (jeśli dotyczy)
-  int _Y; // Współrzędna Y (jeśli dotyczy)    
-  int _Z; // Współrzędna Z (jeśli dotyczy)
-  int _OX; // Współrzędna OX (jeśli dotyczy)
-  int _OY; // Współrzędna OY (jeśli dotyczy)
-  int _OZ; // Współrzędna OZ (jeśli dot
+  float _Speed;      // Szybkość ruchu obiektu (jeśli dotyczy)
+  float _Distance;   // Długość drogi (jeśli dotyczy)
+  float _X; // Współrzędna X (jeśli dotyczy)
+  float _Y; // Współrzędna Y (jeśli dotyczy)    
+  float _Z; // Współrzędna Z (jeśli dotyczy)
+  float _OX; // Współrzędna OX (jeśli dotyczy)
+  float _OY; // Współrzędna OY (jeśli dotyczy)
+  float _OZ; // Współrzędna OZ (jeśli dotyczy)
  public:
   /*!
    * \brief
@@ -46,7 +46,7 @@ private:
     virtual void PrintSyntax() const override;
     virtual void PrintCmd() const override;
     virtual bool ReadParams(std::istream& Strm_CmdsList) override;
-    virtual bool ExecCmd(Scene& Scn) override;
+    virtual bool ExecCmd(Scene& Scn, ComChannel& Channel) override;
  };
 
 #endif

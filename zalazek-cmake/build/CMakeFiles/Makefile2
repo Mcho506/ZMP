@@ -116,12 +116,12 @@ plugin/clean: plugin/CMakeFiles/Interp4Pause.dir/clean
 CMakeFiles/cmds_interpreter.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cmds_interpreter.dir/build.make CMakeFiles/cmds_interpreter.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cmds_interpreter.dir/build.make CMakeFiles/cmds_interpreter.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles --progress-num=9,10,11,12,13,14,15 "Built target cmds_interpreter"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles --progress-num=9,10,11,12,13,14,15,16 "Built target cmds_interpreter"
 .PHONY : CMakeFiles/cmds_interpreter.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/cmds_interpreter.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles 7
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/cmds_interpreter.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles 0
 .PHONY : CMakeFiles/cmds_interpreter.dir/rule
@@ -133,7 +133,7 @@ cmds_interpreter: CMakeFiles/cmds_interpreter.dir/rule
 # codegen rule for target.
 CMakeFiles/cmds_interpreter.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cmds_interpreter.dir/build.make CMakeFiles/cmds_interpreter.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles --progress-num=9,10,11,12,13,14,15 "Finished codegen for target cmds_interpreter"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/build/CMakeFiles --progress-num=9,10,11,12,13,14,15,16 "Finished codegen for target cmds_interpreter"
 .PHONY : CMakeFiles/cmds_interpreter.dir/codegen
 
 # clean rule for target.

@@ -1,0 +1,6 @@
+Set trzeci 1 2 3 0 0 0
+Move trzeci 1 1
+Rotate trzeci OX 5 50
+Set czwarty 3 2 1 0 0 0 
+Move czwarty 2 2
+Move czwarty 0 0 0

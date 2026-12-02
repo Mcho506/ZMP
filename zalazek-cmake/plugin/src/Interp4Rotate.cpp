@@ -6,6 +6,7 @@
 #include "Scene.hh"
 using std::cout;
 using std::endl;
+
 extern "C" {
     AbstractInterp4Command* CreateCmdInterp(void);
 }
@@ -26,23 +27,38 @@ void Interp4Rotate::PrintSyntax() const
 }
 
 bool Interp4Rotate::ReadParams(std::istream& Strm_CmdsList) {
-    Strm_CmdsList >> _ObjectName >> _Angle >> _RotationSpeed; // Wczytaj nazwę obiektu, kąt i prędkość obrotu
+    Strm_CmdsList >> _ObjectName >> _Axis >> _RotationSpeed >> _Angle; // Wczytaj nazwę obiektu, oś, kąt i prędkość obrotu
     return true;
 }
 
 void Interp4Rotate::PrintCmd() const {
-    std::cout << "Rotate  -- obróć o " << _Angle << " deg/s" << std::endl;
+    std::cout << "Rotate  -- obróć " << _ObjectName << " w okół osi " << _Axis << " stopni z prędkością " << _RotationSpeed << " deg/s" << " o " << _Angle << " deg" << std::endl;
 }
 
-bool Interp4Rotate::ExecCmd(Scene& Scn) {
+bool Interp4Rotate::ExecCmd(Scene& Scn, ComChannel& Channel) {
     std::shared_ptr<GeomObject> obj = Scn.FindGeomObj(_ObjectName);
     if (obj == nullptr) {
-        std::cerr << "Błąd wykonania Rotate obiekt " << _ObjectName << " nie istnieje!" << std::endl;
-    
+        std::cerr << "Błąd wykonania Rotate: obiekt " << _ObjectName << " nie istnieje!" << std::endl;
         return false;
     }
-    obj.ModRotation(_Angle);
-    
+
+    // Przykładowy krok pętli obrotu (z uwzględnieniem prędkości kątowej i czasu kroku)
+    {
+        std::lock_guard<std::mutex> objLock(obj->GetGuard()); // lub obj->LockAccess() / UnlockAccess()
+        if (_Axis == "OX") {
+            obj->Mod_OX(_Angle);
+        } else if (_Axis == "OY") {
+            obj->Mod_OY(_Angle);
+        } else if (_Axis == "OZ") {
+            obj->Mod_OZ(_Angle);
+        } else {
+            std::cerr << "Błąd wykonania Rotate: niepoprawna oś obrotu: " << _Axis << std::endl;
+            return false;
+        }
+    }
+
+    // Bezpieczne wypisanie stanu na ekran przez ComChannel
+    Channel.Send("Rotate " + _ObjectName + " oś " + _Axis);
 
     return true;
 }
