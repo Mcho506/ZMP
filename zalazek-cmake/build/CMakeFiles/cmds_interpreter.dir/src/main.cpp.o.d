@@ -197,7 +197,8 @@ CMakeFiles/cmds_interpreter.dir/src/main.cpp.o: \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/Scene.hh \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/GeomObject.hh \
  /usr/include/c++/15/mutex /usr/include/c++/15/bits/std_mutex.h \
- /usr/include/c++/15/bits/unique_lock.h \
+ /usr/include/c++/15/bits/unique_lock.h /usr/include/c++/15/array \
+ /usr/include/c++/15/compare \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/g3dVector.hh \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/geomVector.hh \
  /usr/include/c++/15/cmath /usr/include/math.h \
@@ -233,4 +234,99 @@ CMakeFiles/cmds_interpreter.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/quoted_string.h /usr/include/c++/15/sstream \
  /usr/include/c++/15/bits/sstream.tcc /usr/include/c++/15/cassert \
  /usr/include/assert.h \
- /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/ComChannel.hh
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/Configuration.hh \
+ /usr/include/c++/15/list /usr/include/c++/15/bits/stl_list.h \
+ /usr/include/c++/15/bits/list.tcc \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/ComChannel.hh \
+ /usr/include/xercesc/sax2/SAX2XMLReader.hpp \
+ /usr/include/xercesc/util/XercesDefs.hpp \
+ /usr/include/xercesc/util/Xerces_autoconf_config.hpp \
+ /usr/include/inttypes.h /usr/include/xercesc/util/XercesVersion.hpp \
+ /usr/include/xercesc/util/XMLUniDefs.hpp \
+ /usr/include/xercesc/framework/XMLValidator.hpp \
+ /usr/include/xercesc/framework/XMLAttr.hpp \
+ /usr/include/xercesc/util/PlatformUtils.hpp \
+ /usr/include/xercesc/util/XMLException.hpp \
+ /usr/include/xercesc/util/XMemory.hpp /usr/include/c++/15/stdlib.h \
+ /usr/include/xercesc/util/XMLExceptMsgs.hpp \
+ /usr/include/xercesc/dom/DOMError.hpp \
+ /usr/include/xercesc/util/XMLUni.hpp \
+ /usr/include/xercesc/framework/XMLErrorReporter.hpp \
+ /usr/include/xercesc/util/PanicHandler.hpp \
+ /usr/include/xercesc/util/XMLFileMgr.hpp \
+ /usr/include/xercesc/util/XMLMutexMgr.hpp \
+ /usr/include/xercesc/util/QName.hpp \
+ /usr/include/xercesc/util/XMLString.hpp \
+ /usr/include/xercesc/util/BaseRefVectorOf.hpp \
+ /usr/include/xercesc/util/ArrayIndexOutOfBoundsException.hpp \
+ /usr/include/xercesc/util/XMLEnumerator.hpp \
+ /usr/include/xercesc/framework/MemoryManager.hpp \
+ /usr/include/xercesc/util/BaseRefVectorOf.c \
+ /usr/include/xercesc/framework/XMLBuffer.hpp /usr/include/string.h \
+ /usr/include/strings.h /usr/include/xercesc/internal/XSerializable.hpp \
+ /usr/include/xercesc/internal/XSerializeEngine.hpp \
+ /usr/include/xercesc/util/RefHashTableOf.hpp \
+ /usr/include/xercesc/util/Hashers.hpp \
+ /usr/include/xercesc/util/IllegalArgumentException.hpp \
+ /usr/include/xercesc/util/NoSuchElementException.hpp \
+ /usr/include/xercesc/util/RuntimeException.hpp \
+ /usr/include/xercesc/util/RefHashTableOf.c \
+ /usr/include/xercesc/util/Janitor.hpp \
+ /usr/include/xercesc/util/Janitor.c \
+ /usr/include/xercesc/util/NullPointerException.hpp \
+ /usr/include/xercesc/util/ValueVectorOf.hpp \
+ /usr/include/xercesc/util/ValueVectorOf.c \
+ /usr/include/xercesc/internal/XSerializationException.hpp \
+ /usr/include/xercesc/internal/XProtoType.hpp \
+ /usr/include/xercesc/framework/XMLAttDef.hpp \
+ /usr/include/xercesc/validators/datatype/DatatypeValidator.hpp \
+ /usr/include/xercesc/util/KVStringPair.hpp \
+ /usr/include/xercesc/util/regx/RegularExpression.hpp \
+ /usr/include/xercesc/util/RefArrayVectorOf.hpp \
+ /usr/include/xercesc/util/RefArrayVectorOf.c \
+ /usr/include/xercesc/util/regx/Op.hpp \
+ /usr/include/xercesc/util/RefVectorOf.hpp \
+ /usr/include/xercesc/util/RefVectorOf.c \
+ /usr/include/xercesc/util/regx/TokenFactory.hpp \
+ /usr/include/xercesc/util/regx/Token.hpp \
+ /usr/include/xercesc/util/Mutexes.hpp \
+ /usr/include/xercesc/util/regx/BMPattern.hpp \
+ /usr/include/xercesc/util/regx/OpFactory.hpp \
+ /usr/include/xercesc/util/regx/RegxUtil.hpp \
+ /usr/include/xercesc/validators/schema/SchemaSymbols.hpp \
+ /usr/include/xercesc/framework/psvi/XSSimpleTypeDefinition.hpp \
+ /usr/include/xercesc/framework/psvi/XSTypeDefinition.hpp \
+ /usr/include/xercesc/framework/psvi/XSObject.hpp \
+ /usr/include/xercesc/framework/psvi/XSConstants.hpp \
+ /usr/include/xercesc/framework/ValidationContext.hpp \
+ /usr/include/xercesc/util/NameIdPool.hpp \
+ /usr/include/xercesc/util/NameIdPool.c \
+ /usr/include/xercesc/framework/XMLValidityCodes.hpp \
+ /usr/include/xercesc/framework/XMLPScanToken.hpp \
+ /usr/include/xercesc/validators/common/Grammar.hpp \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+ /usr/include/xercesc/framework/XMLElementDecl.hpp \
+ /usr/include/xercesc/framework/XMLAttDefList.hpp \
+ /usr/include/xercesc/framework/XMLEntityDecl.hpp \
+ /usr/include/xercesc/framework/XMLNotationDecl.hpp \
+ /usr/include/xercesc/sax2/XMLReaderFactory.hpp \
+ /usr/include/xercesc/sax/SAXException.hpp \
+ /usr/include/xercesc/sax2/DefaultHandler.hpp \
+ /usr/include/xercesc/sax2/ContentHandler.hpp \
+ /usr/include/xercesc/sax2/LexicalHandler.hpp \
+ /usr/include/xercesc/sax2/DeclHandler.hpp \
+ /usr/include/xercesc/sax/DTDHandler.hpp \
+ /usr/include/xercesc/sax/EntityResolver.hpp \
+ /usr/include/xercesc/sax/ErrorHandler.hpp \
+ /usr/include/xercesc/sax/SAXParseException.hpp \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/xmlinterp.hh \
+ /usr/include/xercesc/sax/Locator.hpp \
+ /usr/include/xercesc/sax2/Attributes.hpp \
+ /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/inc/Configuration.hh

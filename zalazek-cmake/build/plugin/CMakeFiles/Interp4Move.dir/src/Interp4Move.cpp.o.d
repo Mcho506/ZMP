@@ -219,7 +219,8 @@ plugin/CMakeFiles/Interp4Move.dir/src/Interp4Move.cpp.o: \
  /usr/include/c++/15/pstl/execution_defs.h \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/GeomObject.hh \
  /usr/include/c++/15/mutex /usr/include/c++/15/bits/std_mutex.h \
- /usr/include/c++/15/bits/unique_lock.h \
+ /usr/include/c++/15/bits/unique_lock.h /usr/include/c++/15/array \
+ /usr/include/c++/15/compare \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/g3dVector.hh \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/../inc/geomVector.hh \
  /usr/include/c++/15/iomanip /usr/include/c++/15/locale \

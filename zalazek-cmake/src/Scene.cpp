@@ -25,3 +25,11 @@ std::shared_ptr<GeomObject> Scene::FindGeomObj(const std::string& ObjName) {
     }
     return it->second;
 }
+
+void Scene::PrintScene() const {
+    std::cout << "Obiekty na scenie:" << std::endl;
+    for (const std::pair<const std::string, std::shared_ptr<GeomObject>>& pair : *this) {
+        std::cout << " - " << pair.first  << ", "; 
+        pair.second->PrintBasics();
+    }
+}

@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/cmake_install.cmake",
+		"/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/plugin/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

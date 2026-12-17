@@ -26,7 +26,7 @@ public:
     bool AddPlugin(const std::string& CmdName, const std::string& LibName);
     std::shared_ptr<LibInterface> FindPlugin(const std::string& CmdName) const;
     int AddAllPlugins();
-
+    void PrintCommands() const;
 
 };
 

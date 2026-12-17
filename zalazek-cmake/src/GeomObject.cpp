@@ -12,6 +12,37 @@ void GeomObject::SetName(const std::string& Name) {
 const Vector3D& GeomObject::GetPos_m() const {
     return _Pos_m;
 }
+void GeomObject::SetType(const std::string& Type) {
+    _Type = Type;
+}
+
+void GeomObject::SetScale_m(float X, float Y, float Z) {
+    _Scale_m = Vector3D(X, Y, Z);
+}
+void GeomObject::SetShift_m(float X, float Y, float Z) {
+    _Shift_m = Vector3D(X, Y, Z);
+}
+const Vector3D& GeomObject::GetScale_m() {
+    return _Scale_m;
+}
+const Vector3D& GeomObject::GetShift_m() {
+    return _Shift_m;
+}
+const std::array<int, 3>& GeomObject::GetColor() {
+    return _Color_m;
+}
+const std::string& GeomObject::GetType() {
+    return _Type;
+}
+void GeomObject::PrintBasics() const {
+    std::cout << "Pozycja: " << _Pos_m << ", Orientacja: " << _Orient_m << ", Skala: " << _Scale_m << ", Przesunięcie: " << _Shift_m << ", Kolor: (" << _Color_m[0] << ", " << _Color_m[1] << ", " << _Color_m[2] << ") " << "Typ: " << _Type << std::endl;
+}
+void GeomObject::SetColor(int R, int G, int B) {
+    _Color_m[0] = R;
+    _Color_m[1] = G;
+    _Color_m[2] = B;
+}
+
 
 void GeomObject::ModPos_m(float X, float Y, float Z) {
     Vector3D move = Vector3D(X, Y, Z);

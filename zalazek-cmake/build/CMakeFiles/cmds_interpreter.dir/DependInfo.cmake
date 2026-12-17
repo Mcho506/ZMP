@@ -15,6 +15,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/Scene.cpp" "CMakeFiles/cmds_interpreter.dir/src/Scene.cpp.o" "gcc" "CMakeFiles/cmds_interpreter.dir/src/Scene.cpp.o.d"
   "/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/Set4LibInterface.cpp" "CMakeFiles/cmds_interpreter.dir/src/Set4LibInterface.cpp.o" "gcc" "CMakeFiles/cmds_interpreter.dir/src/Set4LibInterface.cpp.o.d"
   "/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/main.cpp" "CMakeFiles/cmds_interpreter.dir/src/main.cpp.o" "gcc" "CMakeFiles/cmds_interpreter.dir/src/main.cpp.o.d"
+  "/home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/xmlinterp.cpp" "CMakeFiles/cmds_interpreter.dir/src/xmlinterp.cpp.o" "gcc" "CMakeFiles/cmds_interpreter.dir/src/xmlinterp.cpp.o.d"
   "" "cmds_interpreter" "gcc" "CMakeFiles/cmds_interpreter.dir/link.d"
   )
 

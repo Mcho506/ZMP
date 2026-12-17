@@ -13,6 +13,9 @@ public:
 
     bool AddGeomObj(const std::string& ObjName);
     std::shared_ptr<GeomObject> FindGeomObj(const std::string& ObjName);
+    void PrintScene() const;
+    
+    
 };
 
 #endif // SCENE_HH

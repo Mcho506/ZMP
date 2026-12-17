@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "../inc/Set4LibInterface.h"
+#include <memory>
 
 using namespace std;
 
@@ -50,4 +51,21 @@ int Set4LibInterface::AddAllPlugins()
         return 1;
     }
     return 0;
+}
+
+void Set4LibInterface::PrintCommands() const
+{
+    std::map<std::string, std::shared_ptr<LibInterface>>::const_iterator it;
+
+    for (it = _LibCollection.begin(); it != _LibCollection.end(); ++it) {
+        if (it->first == "Move") {
+            std::cout << "Wtyczka Move: <NazwaObiektu> <Szybkosc [m/s]> <Dlugosc Drogi [m]>" << std::endl;
+        } else if (it->first == "Set") {
+            std::cout << "Wtyczka Set: <NazwaObiektu> <X> <Y> <Z> <kat OX> <kat OY> <kat OZ>" << std::endl;
+        } else if (it->first == "Rotate") {
+            std::cout << "Wtyczka Rotate: <NazwaObiektu> <Oś obrotu [OX/OY/OZ]> <prędkość kątowa [deg/s]> <Kąt [deg]>" << std::endl;
+        } else if (it->first == "Pause") {
+            std::cout << "Wtyczka Pause: <CzasPauzy [ms]>" << std::endl;
+        }
+    }
 }

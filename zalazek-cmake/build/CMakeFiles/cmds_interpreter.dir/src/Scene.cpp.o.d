@@ -175,6 +175,7 @@ CMakeFiles/cmds_interpreter.dir/src/Scene.cpp.o: \
  /usr/include/c++/15/bits/std_mutex.h \
  /usr/include/c++/15/bits/unique_lock.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/error_constants.h \
+ /usr/include/c++/15/array /usr/include/c++/15/compare \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/../inc/g3dVector.hh \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/../inc/geomVector.hh \
  /usr/include/c++/15/iostream /usr/include/c++/15/ostream \

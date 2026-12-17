@@ -153,6 +153,7 @@ CMakeFiles/cmds_interpreter.dir/src/GeomObject.cpp.o: \
  /usr/include/c++/15/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h \
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
+ /usr/include/c++/15/array /usr/include/c++/15/compare \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/../inc/g3dVector.hh \
  /home/cinek/robimyco/repos/zamp/zad/zalazek-cmake/src/../inc/geomVector.hh \
  /usr/include/c++/15/iostream /usr/include/c++/15/ostream \
